@@ -1,0 +1,64 @@
+
+1. satir:
+ipsum: 1
+lorem: 1
+
+10. satir:
+ipsum: 1
+lorem: 1
+
+19. satir:
+ipsum: 1
+lorem: 1
+
+28. satir:
+ipsum: 1
+lorem: 2
+
+29. satir:
+lorem: 1
+
+30. satir:
+lorem: 1
+
+31. satir:
+lorem: 1
+
+32. satir:
+lorem: 1
+
+33. satir:
+lorem: 1
+
+34. satir:
+lorem: 1
+
+35. satir:
+lorem: 1
+
+37. satir:
+ipsum: 3
+lorem: 3
+
+38. satir:
+lorem: 2
+
+39. satir:
+lorem: 2
+
+40. satir:
+lorem: 2
+
+41. satir:
+lorem: 2
+
+42. satir:
+lorem: 2
+
+43. satir:
+lorem: 2
+
+44. satir:
+lorem: 2
+
+Toplam tekrar sayisi: 36
