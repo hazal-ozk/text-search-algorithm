@@ -1,64 +1,90 @@
+---DETAYLI ARAMA RAPORU---
 
-1. satir:
-ipsum: 1
-lorem: 1
+[Satir 1]: lorem ipsum dolor sit amet
 
-10. satir:
-ipsum: 1
-lorem: 1
+> 'lorem' kelimesi 1 kez gecti.
+> 'ipsum' kelimesi 1 kez gecti.
 
-19. satir:
-ipsum: 1
-lorem: 1
+[Satir 10]: lorem ipsum dolor sit amet
 
-28. satir:
-ipsum: 1
-lorem: 2
+> 'lorem' kelimesi 1 kez gecti.
+> 'ipsum' kelimesi 1 kez gecti.
 
-29. satir:
-lorem: 1
+[Satir 19]: lorem ipsum dolor sit amet
 
-30. satir:
-lorem: 1
+> 'lorem' kelimesi 1 kez gecti.
+> 'ipsum' kelimesi 1 kez gecti.
 
-31. satir:
-lorem: 1
+[Satir 28]: lorem ipsum dolor sit amet lorem
 
-32. satir:
-lorem: 1
+> 'lorem' kelimesi 2 kez gecti.
+> 'ipsum' kelimesi 1 kez gecti.
 
-33. satir:
-lorem: 1
+[Satir 29]: consectetur adipiscing elit lorem
 
-34. satir:
-lorem: 1
+> 'lorem' kelimesi 1 kez gecti.
 
-35. satir:
-lorem: 1
+[Satir 30]: sed do eiusmod tempor incididunt ut labore et dolore magna aliqua lorem
 
-37. satir:
-ipsum: 3
-lorem: 3
+> 'lorem' kelimesi 1 kez gecti.
 
-38. satir:
-lorem: 2
+[Satir 31]: ut enim ad minim veniam lorem
 
-39. satir:
-lorem: 2
+> 'lorem' kelimesi 1 kez gecti.
 
-40. satir:
-lorem: 2
+[Satir 32]: quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat lorem
 
-41. satir:
-lorem: 2
+> 'lorem' kelimesi 1 kez gecti.
 
-42. satir:
-lorem: 2
+[Satir 33]: duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur lorem
 
-43. satir:
-lorem: 2
+> 'lorem' kelimesi 1 kez gecti.
 
-44. satir:
-lorem: 2
+[Satir 34]: excepteur sint occaecat cupidatat non proident lorem
+
+> 'lorem' kelimesi 1 kez gecti.
+
+[Satir 35]: sunt in culpa qui officia deserunt mollit anim id est laborum lorem
+
+> 'lorem' kelimesi 1 kez gecti.
+
+[Satir 37]: lorem ipsum lorem ipsum lorem ipsum
+
+> 'lorem' kelimesi 3 kez gecti.
+> 'ipsum' kelimesi 3 kez gecti.
+
+[Satir 38]: dolor sit amet lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 39]: consectetur adipiscing elit lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 40]: sed do eiusmod tempor incididunt ut labore lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 41]: ut enim ad minim veniam lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 42]: quis nostrud exercitation lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 43]: duis aute irure dolor lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+[Satir 44]: excepteur sint occaecat lorem lorem
+
+> 'lorem' kelimesi 2 kez gecti.
+
+
+--GENEL OZET--
+'lorem' kelimesi toplam 29 kez bulundu.
+'ipsum' kelimesi toplam 7 kez bulundu.
 
 Toplam tekrar sayisi: 36
+Islem suresi: 0.0000 saniye
