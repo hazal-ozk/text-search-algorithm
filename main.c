@@ -44,7 +44,7 @@ int main() {
 
     do
     {
-        printf("Islennecek dosya adini giriniz(cikmak icin 'q' yazin): ");
+        printf("Islenecek dosya adini giriniz(cikmak icin 'q' yazin): ");
         scanf("%99s", dosyaAdi);
         
         if(strcmp(dosyaAdi,"q") == 0){
@@ -132,6 +132,6 @@ int main() {
 
     fclose(dosya);
     fclose(rapor);
-    printf("\nArama islemi tammalandi!\n");
+    printf("\nArama islemi tamamlandi!\n");
     return 0;
 }
